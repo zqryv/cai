@@ -1,0 +1,3 @@
+ssq/data/*.csv
+__pycache__/
+*.pyc
